@@ -1,6 +1,6 @@
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/dmitriikuleshov/helpdesk-system
 cd helpdesk
 ```
 
